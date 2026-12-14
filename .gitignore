@@ -1,0 +1,13 @@
+# Ignore datasets and virtual environments
+dataset/
+venv/
+env/
+
+# Ignore python cache
+__pycache__/
+*.pyc
+
+# Ignore zips and temp files
+*.zip
+log.txt
+agent-trace.zip
